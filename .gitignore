@@ -1,0 +1,12 @@
+# Node (frontend)
+node_modules/
+.next/
+dist/
+
+# Go (backend)
+bin/
+*.exe
+
+# General
+.env
+.DS_Store
